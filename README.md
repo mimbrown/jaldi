@@ -87,7 +87,10 @@ or written.
 
 A tag `v*` builds `aarch64-apple-darwin`, `x86_64-unknown-linux-gnu` and
 `aarch64-unknown-linux-gnu` binaries and attaches them, with a
-`SHA256SUMS`, to a GitHub release. The toolchain is pinned
+`SHA256SUMS`, to a GitHub release. The Linux binaries run on glibc 2.39
+(Ubuntu 24.04) or newer: each is built on an image named by version, and
+the release fails if a binary needs a newer glibc than that floor. The
+toolchain is pinned
 (`rust-toolchain.toml`) to the one tsrs builds on; tsrs is a git
 dependency pinned by revision, since its crates are not
 published.
