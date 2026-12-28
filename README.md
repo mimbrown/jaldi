@@ -85,8 +85,9 @@ or written.
 
 ## Release
 
-A tag `v*` builds `aarch64-apple-darwin` and `x86_64-unknown-linux-gnu`
-binaries and attaches them, with a `SHA256SUMS`, to a GitHub release. The
-toolchain is pinned (`rust-toolchain.toml`) to the one tsrs builds on;
-tsrs is a git dependency pinned by revision, since its crates are not
+A tag `v*` builds `aarch64-apple-darwin`, `x86_64-unknown-linux-gnu` and
+`aarch64-unknown-linux-gnu` binaries and attaches them, with a
+`SHA256SUMS`, to a GitHub release. The toolchain is pinned
+(`rust-toolchain.toml`) to the one tsrs builds on; tsrs is a git
+dependency pinned by revision, since its crates are not
 published.
